@@ -3,7 +3,7 @@ name = "harbor"
 version = "0.1.0"
 edition = "2021"
 description = "Send files between a Windows PC and Android devices on the same local network"
-license = "MIT"
+license = "GPL-3.0-only"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
