@@ -1,0 +1,22 @@
+# Local tool and editor settings
+.claude/
+.vs/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Signing keys and local secrets
+*.pfx
+*.snk
+*.env
+
+# Build output
+/target/
+/gen/
+node_modules/
