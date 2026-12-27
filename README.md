@@ -76,9 +76,4 @@ Settings.
 
 ## License
 
-Copyright (C) 2026 RE603
-
-Harbor is free software, released under the [GNU General Public License, version 3](LICENSE).
-You are free to use, change and share it, also commercially. If you pass on Harbor or
-something built from it, you must make its source code available under the same license.
-It comes without any warranty.
+Harbor is open source under the [GPL-3.0 license](LICENSE). You are free to use, change and share it, as long as what you share stays open under the same license.
