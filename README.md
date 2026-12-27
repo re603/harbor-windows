@@ -10,8 +10,9 @@ no questions.
   <img src="docs/dark.png" width="32%" alt="The same window in dark mode">
 </p>
 
-This is the Windows app. You also need
-[Harbor for Android](https://github.com/re603/harbor-android) on your phone or tablet.
+This is the Windows app. Your phones and tablets use
+[Harbor for Android](https://github.com/re603/harbor-android), which also shares directly
+between two Android devices.
 
 ## Install
 
@@ -19,8 +20,8 @@ This is the Windows app. You also need
    download the file ending in `-setup.exe`.
 2. Run it. Harbor installs for your Windows account only, so it does not ask for
    administrator rights.
-3. Install [Harbor for Android](https://github.com/re603/harbor-android) on your phone or
-   tablet.
+3. Install [Harbor for Android](https://github.com/re603/harbor-android) on each phone and
+   tablet you want to share with.
 
 Needs Windows 10 or 11 (tested on Windows 11).
 
@@ -72,13 +73,6 @@ Settings.
   way. Nothing goes through the internet or a server.
 - **No firewall question.** Windows never asks you to allow anything.
 - **Light.** While the window is closed, Harbor uses only a few megabytes of memory.
-
-## If your phone does not show up
-
-- Make sure both devices are on the same network. Guest Wi-Fi often keeps devices apart
-  from each other, and Harbor cannot work there.
-- Open Harbor on both devices. A freshly installed app has to be started once before
-  other devices can find it.
 
 ## License
 
